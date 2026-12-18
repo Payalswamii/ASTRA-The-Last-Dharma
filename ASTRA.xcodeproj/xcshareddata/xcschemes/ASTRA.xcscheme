@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "73CF6CDA2F9E475D0076DD5F"
-               BuildableName = "KalkiGame"
-               BlueprintName = "KalkiGame"
-               ReferencedContainer = "container:KalkiGame.xcodeproj">
+               BuildableName = "ASTRA"
+               BlueprintName = "ASTRA"
+               ReferencedContainer = "container:ASTRA.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -47,9 +47,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "73CF6CDA2F9E475D0076DD5F"
-            BuildableName = "KalkiGame"
-            BlueprintName = "KalkiGame"
-            ReferencedContainer = "container:KalkiGame.xcodeproj">
+            BuildableName = "ASTRA"
+            BlueprintName = "ASTRA"
+            ReferencedContainer = "container:ASTRA.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -64,9 +64,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "73CF6CDA2F9E475D0076DD5F"
-            BuildableName = "KalkiGame"
-            BlueprintName = "KalkiGame"
-            ReferencedContainer = "container:KalkiGame.xcodeproj">
+            BuildableName = "ASTRA"
+            BlueprintName = "ASTRA"
+            ReferencedContainer = "container:ASTRA.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

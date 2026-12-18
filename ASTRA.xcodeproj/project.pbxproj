@@ -19,11 +19,11 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		73CF6CDB2F9E475D0076DD5F /* KalkiGame */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = KalkiGame; sourceTree = BUILT_PRODUCTS_DIR; };
+		73CF6CDB2F9E475D0076DD5F /* ASTRA */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = ASTRA; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		73CF6CDD2F9E475D0076DD5F /* KalkiGame */ = {
+		73CF6CDD2F9E475D0076DD5F /* ASTRA */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ".";
 			sourceTree = "<group>";
@@ -44,7 +44,7 @@
 		73CF6CD22F9E475D0076DD5F = {
 			isa = PBXGroup;
 			children = (
-				73CF6CDD2F9E475D0076DD5F /* KalkiGame */,
+				73CF6CDD2F9E475D0076DD5F /* ASTRA */,
 				73CF6CDC2F9E475D0076DD5F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -52,7 +52,7 @@
 		73CF6CDC2F9E475D0076DD5F /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				73CF6CDB2F9E475D0076DD5F /* KalkiGame */,
+				73CF6CDB2F9E475D0076DD5F /* ASTRA */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -60,9 +60,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		73CF6CDA2F9E475D0076DD5F /* KalkiGame */ = {
+		73CF6CDA2F9E475D0076DD5F /* ASTRA */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 73CF6CE22F9E475D0076DD5F /* Build configuration list for PBXNativeTarget "KalkiGame" */;
+			buildConfigurationList = 73CF6CE22F9E475D0076DD5F /* Build configuration list for PBXNativeTarget "ASTRA" */;
 			buildPhases = (
 				73CF6CD72F9E475D0076DD5F /* Sources */,
 				73CF6CD82F9E475D0076DD5F /* Frameworks */,
@@ -73,13 +73,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				73CF6CDD2F9E475D0076DD5F /* KalkiGame */,
+				73CF6CDD2F9E475D0076DD5F /* ASTRA */,
 			);
-			name = KalkiGame;
+			name = ASTRA;
 			packageProductDependencies = (
 			);
-			productName = KalkiGame;
-			productReference = 73CF6CDB2F9E475D0076DD5F /* KalkiGame */;
+			productName = ASTRA;
+			productReference = 73CF6CDB2F9E475D0076DD5F /* ASTRA */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -96,7 +96,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 73CF6CD62F9E475D0076DD5F /* Build configuration list for PBXProject "KalkiGame" */;
+			buildConfigurationList = 73CF6CD62F9E475D0076DD5F /* Build configuration list for PBXProject "ASTRA" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -110,7 +110,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				73CF6CDA2F9E475D0076DD5F /* KalkiGame */,
+				73CF6CDA2F9E475D0076DD5F /* ASTRA */,
 			);
 		};
 /* End PBXProject section */
@@ -284,7 +284,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		73CF6CD62F9E475D0076DD5F /* Build configuration list for PBXProject "KalkiGame" */ = {
+		73CF6CD62F9E475D0076DD5F /* Build configuration list for PBXProject "ASTRA" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				73CF6CE02F9E475D0076DD5F /* Debug */,
@@ -293,7 +293,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		73CF6CE22F9E475D0076DD5F /* Build configuration list for PBXNativeTarget "KalkiGame" */ = {
+		73CF6CE22F9E475D0076DD5F /* Build configuration list for PBXNativeTarget "ASTRA" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				73CF6CE32F9E475D0076DD5F /* Debug */,
