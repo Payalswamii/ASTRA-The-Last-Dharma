@@ -68,7 +68,7 @@ namespace
 }
 
 Game::Game()
-: m_window(sf::VideoMode({WINDOW_WIDTH, WINDOW_HEIGHT}), "KALKI")
+: m_window(sf::VideoMode({WINDOW_WIDTH, WINDOW_HEIGHT}), "ASTRA: THE LAST DHARMA")
 , m_resources()
 , m_background(WINDOW_WIDTH, WINDOW_HEIGHT)
 , m_starfield(WINDOW_WIDTH, WINDOW_HEIGHT)
@@ -1150,20 +1150,11 @@ void Game::loadIntroAssets()
 
 void Game::loadMainMenuAssets()
 {
-    m_menuBackgroundLoaded = m_menuBackgroundTexture.loadFromFile("assets/menu/main_menu_bg.png");
+    m_menuBackgroundLoaded = m_menuBackgroundTexture.loadFromFile("assets/menu/ASTRA_MainMenu.png");
 
     if (m_menuBackgroundLoaded)
     {
         m_menuBackgroundSprite.emplace(m_menuBackgroundTexture);
-
-        const auto textureSize = m_menuBackgroundTexture.getSize();
-
-        if (textureSize.x > 0 && textureSize.y > 0)
-        {
-            const float scaleX = static_cast<float>(WINDOW_WIDTH) / static_cast<float>(textureSize.x);
-            const float scaleY = static_cast<float>(WINDOW_HEIGHT) / static_cast<float>(textureSize.y);
-            m_menuBackgroundSprite->setScale({scaleX, scaleY});
-        }
     }
 
     m_menuTitleFontLoaded = m_menuTitleFont.openFromFile("assets/fonts/Orbitron-Bold.ttf");
@@ -1328,21 +1319,21 @@ void Game::drawCinematicIntro()
     {
         const float titlePulse = 0.5f + 0.5f * std::sin(t * 2.15f);
 
-        sf::Text titleGlow(titleFont, "KALKI", 82);
+        sf::Text titleGlow(titleFont, "ASTRA", 82);
         titleGlow.setLetterSpacing(1.6f);
         titleGlow.setStyle(sf::Text::Bold);
         titleGlow.setFillColor(alphaColor(sf::Color(255, 197, 68), (45.f + titlePulse * 35.f) * titleAlpha));
         setCentered(titleGlow, w * 0.5f, 308.f);
         m_window.draw(titleGlow);
 
-        sf::Text title(titleFont, "KALKI", 82);
+        sf::Text title(titleFont, "ASTRA", 82);
         title.setLetterSpacing(1.6f);
         title.setStyle(sf::Text::Bold);
         title.setFillColor(alphaColor(sf::Color(255, 219, 111), 255.f * titleAlpha));
         setCentered(title, w * 0.5f, 306.f);
         m_window.draw(title);
 
-        sf::Text subtitle(narrationFont, "DEFENDER OF DHARMA", 21);
+        sf::Text subtitle(narrationFont, "THE LAST DHARMA", 21);
         subtitle.setLetterSpacing(2.05f);
         subtitle.setFillColor(alphaColor(sf::Color(115, 228, 255), 220.f * titleAlpha));
         setCentered(subtitle, w * 0.5f, 370.f);
@@ -1427,10 +1418,12 @@ void Game::drawMainMenu()
 
     const std::array<float, 3> yPositions =
     {
-        500.f,
-        550.f,
-        600.f
+        420.f,
+        470.f,
+        520.f
     };
+
+    const float menuCenterX = w * 0.25f;
 
     for (int i = 0; i < 3; ++i)
     {
@@ -1446,25 +1439,18 @@ void Game::drawMainMenu()
 
         if (selected)
         {
-            item.setFillColor(alphaColor(sf::Color(255, 222, 125), 226.f + pulse * 24.f));
-
-            sf::Text cyanGlow(optionFont, items[static_cast<std::size_t>(i)], 27);
-            cyanGlow.setLetterSpacing(1.72f);
-            cyanGlow.setStyle(sf::Text::Bold);
-            cyanGlow.setFillColor(sf::Color(55, 225, 255, static_cast<std::uint8_t>(36.f + pulse * 34.f)));
-            setCentered(cyanGlow, w * 0.5f, y + 1.5f);
-            m_window.draw(cyanGlow);
+            item.setFillColor(alphaColor(sf::Color(255, 222, 145), 226.f + pulse * 24.f));
 
             sf::Text goldGlow(optionFont, items[static_cast<std::size_t>(i)], 27);
             goldGlow.setLetterSpacing(1.72f);
             goldGlow.setStyle(sf::Text::Bold);
-            goldGlow.setFillColor(sf::Color(255, 205, 80, static_cast<std::uint8_t>(24.f + pulse * 28.f)));
-            setCentered(goldGlow, w * 0.5f, y - 1.0f);
+            goldGlow.setFillColor(sf::Color(255, 205, 105, static_cast<std::uint8_t>(20.f + pulse * 24.f)));
+            setCentered(goldGlow, menuCenterX, y - 1.0f);
             m_window.draw(goldGlow);
 
             drawSacredDiamond(
                 m_window,
-                {w * 0.5f - 150.f, y},
+                {menuCenterX - 125.f, y},
                 4.5f,
                 sf::Color(255, 224, 130, static_cast<std::uint8_t>(135.f + pulse * 65.f)),
                 45.f + t * 20.f
@@ -1472,7 +1458,7 @@ void Game::drawMainMenu()
 
             drawSacredDiamond(
                 m_window,
-                {w * 0.5f + 150.f, y},
+                {menuCenterX + 125.f, y},
                 4.5f,
                 sf::Color(255, 224, 130, static_cast<std::uint8_t>(135.f + pulse * 65.f)),
                 45.f - t * 20.f
@@ -1480,10 +1466,10 @@ void Game::drawMainMenu()
         }
         else
         {
-            item.setFillColor(sf::Color(232, 226, 205, 165));
+            item.setFillColor(sf::Color(248, 239, 218, 190));
         }
 
-        setCentered(item, w * 0.5f, y);
+        setCentered(item, menuCenterX, y);
         m_window.draw(item);
     }
 

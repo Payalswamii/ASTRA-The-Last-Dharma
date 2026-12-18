@@ -35,7 +35,7 @@ HUD::HUD(const sf::Font& font, unsigned int windowWidth, unsigned int windowHeig
     , m_waveText(font, "WAVE 1", 13)
     , m_weaponLabel(font, "DIVINE ARMAMENT", 10)
     , m_weaponText(font, "CELESTIAL BURST", 15)
-    , m_titleText(font, "KALKI", 13)
+    , m_titleText(font, "ASTRA", 13)
     , m_gameOverText(font, "GAME OVER", 58)
     , m_finalScoreText(font, "FINAL SCORE: 0", 28)
     , m_restartText(font, "Press ENTER to restart", 19)
@@ -148,7 +148,7 @@ std::string HUD::getLevelIntroLine3(int level) const
         case 2: return "Adharma spreads through division.";
         case 3: return "The universe burns in golden corruption.";
         case 4: return "Remember who you are.";
-        case 5: return "KALKI... RISE.";
+        case 5: return "ASTRA... AWAKENS.";
         default: return "Kalpavimana awakening...";
     }
 }
